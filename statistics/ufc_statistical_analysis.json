@@ -1,30 +1,30 @@
 {
-  "analysis_date": "2026-12-06T19:55:09.137259",
+  "analysis_date": "2026-12-13T05:01:16.476754",
   "model": "V1",
   "t_test": {
     "null_hypothesis_value": 0.96,
-    "t_statistic": 0.8347114717050584,
-    "p_value_one_sided": 0.20235002133301794,
+    "t_statistic": 0.9784316206189001,
+    "p_value_one_sided": 0.16440718543202784,
     "conclusion": "Fail to reject H0"
   },
   "overall_performance": {
-    "total_bets": 244,
-    "total_wins": 125,
-    "total_losses": 118,
-    "win_rate_pct": 51.44,
-    "units_staked": 422.0,
-    "net_units": 28.700284533878364,
-    "rtp_pct": 106.8
+    "total_bets": 249,
+    "total_wins": 128,
+    "total_losses": 119,
+    "win_rate_pct": 51.82,
+    "units_staked": 434.0,
+    "net_units": 37.26028453387836,
+    "rtp_pct": 108.59
   },
   "basic_statistics": {
-    "count": 244,
-    "mean": 1.0236145802205407,
-    "median": 1.1165311653116532,
-    "std": 1.1904610668295088,
+    "count": 249,
+    "mean": 1.0337428015012529,
+    "median": 1.1219512195121952,
+    "std": 1.1892929006388526,
     "min": 0.0,
     "max": 6.25,
     "range": 6.25,
-    "iqr": 1.7449494949494948
+    "iqr": 1.7575757575757576
   },
   "monthly_performance": [
     {
@@ -66,6 +66,14 @@
       "net_units": -8.489006727263783,
       "units_staked": 41.0,
       "win_rate": 0.3888888888888889
+    },
+    {
+      "month": "2026-12",
+      "n_bets": 5,
+      "wins": 3,
+      "net_units": 8.56,
+      "units_staked": 12.0,
+      "win_rate": 0.6
     }
   ],
   "calibration": [
@@ -83,21 +91,21 @@
     },
     {
       "prob_bucket": 0.5,
-      "n": 14,
-      "avg_predicted": 0.5501357142857144,
-      "actual_win_rate": 0.5
+      "n": 16,
+      "avg_predicted": 0.5543625,
+      "actual_win_rate": 0.5625
     },
     {
       "prob_bucket": 0.6,
-      "n": 12,
-      "avg_predicted": 0.6488833333333334,
-      "actual_win_rate": 0.6666666666666666
+      "n": 13,
+      "avg_predicted": 0.6511384615384616,
+      "actual_win_rate": 0.6153846153846154
     },
     {
       "prob_bucket": 0.7,
-      "n": 10,
-      "avg_predicted": 0.73514,
-      "actual_win_rate": 0.7
+      "n": 11,
+      "avg_predicted": 0.7338,
+      "actual_win_rate": 0.6363636363636364
     },
     {
       "prob_bucket": 0.8,
@@ -107,16 +115,16 @@
     },
     {
       "prob_bucket": 0.9,
-      "n": 13,
-      "avg_predicted": 0.9750461538461539,
-      "actual_win_rate": 0.46153846153846156
+      "n": 14,
+      "avg_predicted": 0.9726785714285715,
+      "actual_win_rate": 0.5
     }
   ],
   "bet_size_distribution": {
     "units_by_bucket": {
-      "1": 127,
-      "2": 56,
-      "3": 61
+      "1": 128,
+      "2": 57,
+      "3": 64
     }
   }
 }
