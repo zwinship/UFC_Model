@@ -1,21 +1,21 @@
 # UFC Model — Statistical Analysis
 
-*Updated: 2026-12-06*
+*Updated: 2026-12-13*
 
 ## Overall Performance
 
 | Metric | Value |
 |--------|-------|
-| Total Bets | 244 |
-| Win Rate | 51.44% |
-| Net Units | +28.70u |
-| RTP | 106.8% |
+| Total Bets | 249 |
+| Win Rate | 51.82% |
+| Net Units | +37.26u |
+| RTP | 108.59% |
 
 ## Statistical Test
 
 | | |
 |---|---|
 | H0 (breakeven) | 0.96 |
-| t-statistic | 0.835 |
-| p-value (one-sided) | 0.2024 |
+| t-statistic | 0.978 |
+| p-value (one-sided) | 0.1644 |
 | Conclusion | Fail to reject H0 |
