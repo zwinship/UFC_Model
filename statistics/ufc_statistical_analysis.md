@@ -1,6 +1,6 @@
 # UFC Model — Statistical Analysis
 
-*Updated: 2026-12-14*
+*Updated: 2026-12-20*
 
 ## Overall Performance
 
